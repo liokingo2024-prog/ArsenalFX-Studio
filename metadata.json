@@ -1,0 +1,6 @@
+{
+  "name": "ArsenalFX Studio",
+  "description": "Three.js weapon VFX studio with volumetric muzzle flashes, particle ballistics, procedural AAA gunshot & foley synthesis, and game-ready asset downloads.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
